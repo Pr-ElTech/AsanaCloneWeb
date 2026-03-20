@@ -1,0 +1,12 @@
+.ColBoard {
+  width: 100%;
+  height: max-content;
+  background-color: aqua;
+  display: flex;
+  flex-wrap: wrap;
+
+  h1 {
+    font-size: 50px;
+    color: green;
+  }
+}

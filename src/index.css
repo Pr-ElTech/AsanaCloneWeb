@@ -1,0 +1,29 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+:root {
+  --marketingfont: #690031;
+  --marketing: #ffeaec;
+  --text: #7a7a7a;
+  --text-h: #070707;
+  --bg: #fff;
+  --border: #e5e4e7;
+  --combackground: #000;
+  --code-bg: #f4f3ec;
+  --accent: #aa3bff;
+  --accent-bg: #080808dc;
+  --accent-border: rgba(170, 59, 255, 0.5);
+  --social-bg: rgba(244, 243, 236, 0.5);
+  --background: #ffffff;
+  --heropage: #cbefff;
+  --heropageText: #222875;
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+
+  --sans: system-ui, "Segoe UI", Roboto, sans-serif;
+  --heading: system-ui, "Segoe UI", Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+}

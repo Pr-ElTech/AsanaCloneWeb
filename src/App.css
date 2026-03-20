@@ -1,0 +1,18 @@
+main {
+  width: 100%;
+  height: max-content;
+  /* max-height: 100vh; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .wrapper {
+    width: 90%;
+    gap: 50px;
+    height: max-content;
+    max-height: max-content;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+  }
+}
